@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1796500871491,
+    "nome": "Pedro Henrique Lins",
+    "email": "pedrohenriquelins114@gmail.com",
+    "cargo": "professor",
+    "dataCadastro": "2026-12-05T20:01:11.491Z"
+  },
+  {
+    "id": 1796500961310,
+    "nome": "Henrique",
+    "email": "pedrohenriquelins114@gmail.com",
+    "cargo": "faxineiro",
+    "dataCadastro": "2026-12-05T20:02:41.310Z"
+  },
+  {
+    "id": 1796501047285,
+    "nome": "Paulo",
+    "email": "pedrohenriquelins114@gmail.com",
+    "cargo": "cozinheiro",
+    "dataCadastro": "2026-12-05T20:04:07.285Z"
+  },
+  {
+    "id": 1796501065540,
+    "nome": "Gustavo",
+    "email": "pedrohenriquelins114@gmail.com",
+    "cargo": "faxineiro",
+    "dataCadastro": "2026-12-05T20:04:25.540Z"
+  },
+  {
+    "id": 1796501166626,
+    "nome": "Guilherme",
+    "email": "pedrohenriquelins114@gmail.com",
+    "cargo": "cozinheiro",
+    "dataCadastro": "2026-12-05T20:06:06.626Z"
+  }
+]

@@ -1,0 +1,384 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'elegant';
+    src: url('fontes/elegant_line_7.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/*Professora Samira, eu fiz o HTML e CSS inteiramente (ou quase) na mão, só ultilizei a inteligência artificial para corrigir
+os erros, a repetição de codigo e ajudar na responsividade do site, apenas no CSS.*/
+
+.hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url(imagens/pexels-imagenesclau-36774739.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.cabecalho {
+    color: white;
+    background-color: rgb(7, 19, 28);
+    text-align: center;
+    padding: 20px;
+}
+
+.cabecalho h1 {
+    font-family: 'elegant';
+}
+
+.cabecalho p {
+    padding-top: 6px;
+    font-family: sans-serif;
+    font-size: 12px;
+}
+
+.locais {
+    padding: 0 0 60px 50px;
+    color: white;
+    text-shadow: 2px 4px 6px black;
+}
+
+.locais h1 {
+    display: inline-block;
+    border: 5px solid white;
+    padding: 3px 14px;
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.locais a {
+    display: inline-block;
+    display: block;
+    font-family: sans-serif;
+    font-size: 17px;
+    margin-left: 5px;
+    color: white;
+    
+}
+
+.sessao {
+    background-color: rgb(7, 19, 28);
+    padding: 20px 20px 60px;
+}
+
+.sessao h1 {
+    font-family: 'elegant';
+    color: white;
+    text-align: center;
+    padding: 50px 20px 10px;
+}
+
+.sessao h2 {
+    font-family: 'elegant';
+    color: rgb(7, 56, 99);
+    text-align: center;
+    padding: 50px 20px 10px;
+    font-size: 28px;
+}
+
+.selecao {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 60px auto 80px;
+    justify-content: center;
+    gap: 40px;
+    text-align: center;
+    max-width: 1300px;
+}
+
+.selecao img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.opcao1, .opcao2, .opcao3 {
+    flex: 1 1 300px;
+    max-width: 350px;
+    background-color: rgb(210, 210, 210);
+    color: black;
+    box-shadow: 5px 5px 30px rgb(5, 12, 18);
+    border-radius: 10px;
+    padding: 20px 15px 35px;
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.opcao1 h1, .opcao2 h1, .opcao3 h1 {
+    color: black;
+    font-size: 26px;
+    padding: 30px 0 10px;
+}
+
+.opcao1 p, .opcao2 p, .opcao3 p {
+    text-align: center;
+    font-size: 13px;
+    line-height: 1.5;
+    padding: 10px 10px 25px;
+}
+
+.pagina {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.informacoes2 p {
+    color: white;
+    max-width: 450px;
+    text-align: center;
+    font-family: sans-serif;
+    line-height: 1.6;
+}
+
+.pagina img {
+    width: 240px;
+    border-radius: 6px;
+}
+
+.sessao2 {
+    padding: 0 20px 60px;
+}
+
+.sessao2 h1 {
+    font-family: 'elegant';
+    color: rgb(7, 56, 99);
+    background-color: white;
+    text-align: center;
+    padding: 70px 20px 40px;
+}
+
+.selecao2 {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 20px auto 80px;
+    justify-content: center;
+    gap: 30px;
+    text-align: center;
+    max-width: 1300px;
+}
+
+.selecao2 img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.opcao4, .opcao5, .opcao6, .opcao7 {
+    flex: 1 1 240px;
+    max-width: 270px;
+    background-color: rgb(255, 255, 255);
+    color: black;
+    box-shadow: 5px 5px 30px rgb(182, 182, 182);
+    border-radius: 10px;
+    padding: 15px 15px 25px;
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.opcao4 h1, .opcao5 h1, .opcao6 h1, .opcao7 h1 {
+    font-size: 24px;
+    padding: 20px 0 10px;
+}
+
+.opcao4 p, .opcao5 p, .opcao6 p, .opcao7 p {
+    text-align: center;
+    font-size: 13px;
+    line-height: 1.5;
+    padding: 10px 10px 25px;
+}
+
+.doacao a, .voluntario a{
+    display: inline-block;
+    font-family: 'elegant';
+    background-color: rgb(35, 108, 135);
+    font-size: 17px;
+    text-decoration: none;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 10px;
+    margin-top: auto;
+}
+
+.voluntario a{
+    font-size: 14px;
+    margin: 8px 25px 10px 0px;
+}
+
+.sobre {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    max-width: 1200px;
+    margin: 80px auto;
+    padding: 0 20px;
+}
+
+.imagem img {
+    width: 350px;
+    box-shadow: 5px 5px 10px rgb(182, 182, 182);
+    border-radius: 4px;
+}
+
+.informacoes {
+    line-height: 2;
+    max-width: 500px;
+}
+
+.informacoes h1 {
+    font-family: 'elegant';
+    color: rgb(7, 56, 99);
+    margin-bottom: 25px;
+    font-size: 34px;
+}
+
+.informacoes p {
+    display: inline-block;
+    font-family: sans-serif;
+    font-size: 16px;
+}
+
+.pisa, .veneza, .pompeia, .marcos, .trevi, .verona, .milao {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 110vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-start;
+    padding: 0 20px 80px 50px;
+}
+
+.pisa h1, .veneza h1, .pompeia h1, .marcos h1, .trevi h1, .verona h1, .milao h1 {
+    color: white;
+    text-shadow: 2px 4px 6px black;
+    border: 5px solid white;
+    padding: 3px 14px;
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.pisa a, .veneza a, .pompeia a, .marcos a, .trevi a, .verona a, .milao a {
+    display: inline-block;
+    font-family: sans-serif;
+    font-size: 17px;
+    margin-left: 5px;
+    color: white;
+}
+
+.pisa {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url(imagens/pexels-ganajp-12167747.jpg);
+}
+.veneza {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url(imagens/pexels-wolfgang-1002140-2748019.jpg);
+}
+.pompeia {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url(imagens/pexels-adthiry-18747111.jpg);
+}
+.marcos {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url(imagens/pexels-axp-photography-500641970-18781079.jpg);
+}
+.trevi {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url(imagens/pexels-giuseppe-di-maria-163888120-19828063.jpg);
+}
+.verona {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url(imagens/pexels-ivan-drazic-20457695-6749297.jpg);
+}
+.milao {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url(imagens/pexels-simon-s-1954007-20100974.jpg);
+}
+.rodape{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    background-color: rgb(7, 19, 28);
+    color: white;
+    p{
+        padding: 20px 100px 20px 100px;
+    }
+    a{
+        text-decoration: none;
+        color: white;
+    }
+}
+
+.doacao a:hover, .voluntario a:hover {
+    transform: scale(1.05);
+    background-color: rgb(30, 92, 114);
+}
+
+.locais a:hover, .pisa a:hover, .veneza a:hover, .pompeia a:hover, .marcos a:hover, .trevi a:hover, .verona a:hover, .milao a:hover, .rodape a:hover{
+    color: rgb(180, 211, 252);
+}
+
+.nome{
+    font-family: 'elegant';
+}
+
+
+@media (max-width: 768px) {
+    .locais h1{
+        margin-top: 100%;
+    }
+    .locais,
+    .pisa, .veneza, .pompeia, .marcos, .trevi, .verona, .milao {
+        padding-left: 20px;
+        padding-bottom: 50px;
+        min-height: 75vh;
+    }
+
+    .locais h1,
+    .pisa h1, .veneza h1, .pompeia h1, .marcos h1, .trevi h1, .verona h1, .milao h1 {
+        font-size: 28px;
+        border-width: 3px;
+    }
+
+    .sobre {
+        margin: 50px auto;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .informacoes {
+        line-height: 1.7;
+    }
+
+    .informacoes h1 {
+        font-size: 28px;
+    }
+
+    .opcao1, .opcao2, .opcao3,
+    .opcao4, .opcao5, .opcao6, .opcao7 {
+        max-width: 100%;
+    }
+    .rodape{
+        display: block;
+        max-width: 100%;
+    }
+}

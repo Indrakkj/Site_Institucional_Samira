@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+@font-face {
+    font-family: 'elegant';
+    src: url('elegant_line_7.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body{
+
+    background-color: rgb(35, 108, 135);
+    font-family: 'elegant';
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    
+}
+.container{
+
+    letter-spacing: 2px;
+    flex-direction: column;
+    width: 100%;
+    max-width: 600px; 
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+.usuario{
+
+    background-color: white;
+    border-radius: 10px;
+    padding: 70px;
+    color: rgb(7, 19, 28);
+
+}
+
+h1{
+    
+    font-family: 'elegant';
+    text-align: center;
+    color: rgb(7, 19, 28)1;
+}
+button{
+    background-color: rgb(7, 19, 28);
+    color: white;
+
+}
+button:hover{
+    background-color: white;
+    color: rgb(7, 19, 28);
+    border: 1px solid rgb(7, 19, 28);
+    cursor: pointer;
+}
+input{
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid rgb(7, 19, 28);
+}
+input:focus{
+    outline: none;
+    border: 1px solid white;
+}
+
+.form select{
+    padding-inline: 10px;
+    border-radius: 5px;
+    border: 1px solid white;
+    background-color: white;
+    font-size: 14;
+    cursor: pointer;
+    margin-bottom: 10px ;
+    
+
+}
+
+.form select:focus {
+    outline: none;
+    border-color: rgb(7, 19, 28);
+}
+
+.termos{
+    
+    display: flex;
+    text-align: center;
+    gap: 10px;
+}
+
+.termos label{
+    font-size: 12px;
+}
+.termos input{
+    accent-color: rgb(7, 19, 28);
+}
+
+@keyframes bordaAnimada {
+0%{
+    border-color: aquamarine;
+}   
+25%{
+    border-color: white;
+} 
+50%{
+    border-color: aqua;
+}
+75%{
+    border-color: white;
+}
+100%{
+    border-color: aquamarine;
+}
+}

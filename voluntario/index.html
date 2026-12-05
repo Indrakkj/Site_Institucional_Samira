@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <link rel="stylesheet" href="estilo.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form class="usuario">
+        <div class="container">
+            <h1>Cadastre-se para voluntário</h1>
+            <label for="nome">Nome:</label>
+            <input type="text" name="nome" placeholder="Digite seu nome" id="nome" placeholder="Digite seu nome" required>
+            <label for="email">Email:</label>
+            <input type="email" name="email" placeholder="Digite seu email" id="email" placeholder="Digite seu email" required>
+
+            <label for="selecione">Selecione uma opção: </label>
+            <select name="selecionar" id="selecione" required>
+                <option value="">Selecione...</option>
+                <option value="cozinheiro">Cozinheiro (a)</option>
+                <option value="faxineiro">Faxineiro (a)</option>
+                <option value="professor">Professor (a)</option>
+                <option value="professor">Outro</option>
+            </select>
+            <div class="termos">
+                <label for="termos">Aceito os termos </label>
+                <input type="checkbox" name="termos" id="termos" required>
+            </div>
+            <button type="submit">Cadastrar</button>
+    </form>
+<script src="script.js"></script>
+</body>
+</html>
